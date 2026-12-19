@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy profile for GitHub: one simple question at a time</title>
+<meta name="description" content="Make your GitHub profile page by answering one simple question at a time. Live preview and a guide that shows where to click to put it online. Free, in English, Portuguese and Spanish.">
+<meta property="og:title" content="Easy profile for GitHub">
+<meta property="og:description" content="Answer one simple question at a time, see your page take shape and put it online. No coding.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#eef3ee">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="https://e81.uk"><img src="logo.png" alt="E81 Solutions" width="36" height="36"></a>
+  <span id="title">Easy profile for GitHub</span>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select>
+</header>
+<main>
+  <section id="ask" aria-live="off"><noscript>This page needs JavaScript.</noscript></section>
+  <aside id="side" aria-labelledby="side-title">
+    <p id="side-title"></p>
+    <div class="sheet"><div class="who"><span id="avatar"></span><span id="handle"></span></div><article id="page"></article></div>
+  </aside>
+</main>
+<button type="button" id="peek" aria-expanded="false" aria-controls="side"></button>
+<footer><p id="foot"></p><p><span id="official"></span> <a id="source" href="https://github.com/E81SOLUTIONS/easy-github-profile"></a></p></footer>
+<script src="texts.js"></script>
+<script src="profile.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
